@@ -1,0 +1,1 @@
+# pulseira_sos_firmware
